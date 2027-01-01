@@ -1,0 +1,171 @@
+{
+  "samples": 496,
+  "donors": 8,
+  "interval_target": 0.9,
+  "instrument": {
+    "final_model": "ridge2-Lab",
+    "colour_sd": 0,
+    "selection_mae_log": {
+      "ridge2-Lab": 0.1569,
+      "svr-Lab": 0.1648,
+      "extratrees-Lab": 0.1713,
+      "ridge2-ab": 0.2081,
+      "svr-ab": 0.1981,
+      "extratrees-ab": 0.2073
+    },
+    "chosen_per_fold": {
+      "1": "ridge2-Lab",
+      "2": "ridge2-Lab",
+      "3": "ridge2-Lab",
+      "4": "ridge2-Lab",
+      "5": "ridge2-Lab",
+      "6": "ridge2-Lab",
+      "7": "ridge2-Lab",
+      "8": "ridge2-Lab"
+    },
+    "overall": {
+      "n": 496,
+      "median_abs_err_h": 34.1,
+      "mae_h": 66.4,
+      "coverage": 0.873
+    },
+    "by_age": {
+      "0-6 jam": {
+        "n": 56,
+        "median_abs_err_h": 0.75,
+        "mae_h": 1.08,
+        "coverage": 0.911
+      },
+      "7-24 jam": {
+        "n": 80,
+        "median_abs_err_h": 2.08,
+        "mae_h": 2.5,
+        "coverage": 0.863
+      },
+      "2-7 hari": {
+        "n": 48,
+        "median_abs_err_h": 14.51,
+        "mae_h": 18.27,
+        "coverage": 0.896
+      },
+      "8-30 hari": {
+        "n": 136,
+        "median_abs_err_h": 43.68,
+        "mae_h": 60.04,
+        "coverage": 0.875
+      },
+      "31-60 hari": {
+        "n": 176,
+        "median_abs_err_h": 129.9,
+        "mae_h": 134.27,
+        "coverage": 0.858
+      }
+    },
+    "coverage_per_donor": {
+      "1": 0.871,
+      "2": 0.597,
+      "3": 0.919,
+      "4": 0.968,
+      "5": 0.968,
+      "6": 0.968,
+      "7": 0.806,
+      "8": 0.887
+    },
+    "coverage_by_colour_sd": {
+      "0": 0.873,
+      "1": 0.421,
+      "3": 0.212,
+      "5": 0.103
+    },
+    "halfwidth_log": [
+      0.55,
+      0.377,
+      0.351,
+      0.235
+    ],
+    "domain_limit": 2.72
+  },
+  "photo": {
+    "final_model": "svr-ab",
+    "colour_sd": 3,
+    "selection_mae_log": {
+      "ridge2-Lab": 0.8521,
+      "svr-Lab": 0.7598,
+      "extratrees-Lab": 0.7822,
+      "ridge2-ab": 0.849,
+      "svr-ab": 0.7431,
+      "extratrees-ab": 0.7882
+    },
+    "chosen_per_fold": {
+      "1": "svr-ab",
+      "2": "svr-ab",
+      "3": "svr-ab",
+      "4": "svr-ab",
+      "5": "svr-ab",
+      "6": "svr-ab",
+      "7": "svr-ab",
+      "8": "svr-ab"
+    },
+    "overall": {
+      "n": 496,
+      "median_abs_err_h": 167.56,
+      "mae_h": 244.93,
+      "coverage": 0.877
+    },
+    "by_age": {
+      "0-6 jam": {
+        "n": 56,
+        "median_abs_err_h": 2.46,
+        "mae_h": 10.55,
+        "coverage": 0.893
+      },
+      "7-24 jam": {
+        "n": 80,
+        "median_abs_err_h": 11.74,
+        "mae_h": 87.52,
+        "coverage": 0.825
+      },
+      "2-7 hari": {
+        "n": 48,
+        "median_abs_err_h": 148.36,
+        "mae_h": 263.1,
+        "coverage": 0.521
+      },
+      "8-30 hari": {
+        "n": 136,
+        "median_abs_err_h": 232.97,
+        "mae_h": 274.53,
+        "coverage": 0.971
+      },
+      "31-60 hari": {
+        "n": 176,
+        "median_abs_err_h": 308.28,
+        "mae_h": 363.22,
+        "coverage": 0.92
+      }
+    },
+    "coverage_per_donor": {
+      "1": 0.871,
+      "2": 0.952,
+      "3": 0.887,
+      "4": 0.871,
+      "5": 0.839,
+      "6": 0.871,
+      "7": 0.871,
+      "8": 0.855
+    },
+    "coverage_by_colour_sd": {
+      "0": 0.98,
+      "1": 0.976,
+      "3": 0.877,
+      "5": 0.71
+    },
+    "halfwidth_log": [
+      1.046,
+      1.794,
+      2.622,
+      1.49
+    ],
+    "domain_limit": 3.21
+  }
+}

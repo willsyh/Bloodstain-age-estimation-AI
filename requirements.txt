@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+pillow
+fastapi
+uvicorn
+python-multipart
+pytest
+httpx
+matplotlib
+ipykernel

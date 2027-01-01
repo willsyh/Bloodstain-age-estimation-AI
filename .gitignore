@@ -1,0 +1,6 @@
+data/raw/
+__pycache__/
+.pytest_cache/
+data/own/
+data/processed/bloodnet/
+models/own_model.joblib

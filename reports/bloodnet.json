@@ -1,0 +1,127 @@
+{
+  "photos": 48042,
+  "stain_groups": 37,
+  "chance": 0.2,
+  "results": [
+    {
+      "input": "background",
+      "stains": "new",
+      "session": "new session",
+      "balanced_accuracy": 0.413,
+      "accuracy_min": 0.361,
+      "accuracy_max": 0.478,
+      "mae_days": 6.37,
+      "runs": 5
+    },
+    {
+      "input": "background",
+      "stains": "new",
+      "session": "same session",
+      "balanced_accuracy": 0.492,
+      "accuracy_min": 0.452,
+      "accuracy_max": 0.563,
+      "mae_days": 5.3,
+      "runs": 5
+    },
+    {
+      "input": "background",
+      "stains": "seen",
+      "session": "new session",
+      "balanced_accuracy": 0.434,
+      "accuracy_min": 0.434,
+      "accuracy_max": 0.434,
+      "mae_days": 6.23,
+      "runs": 1
+    },
+    {
+      "input": "background",
+      "stains": "seen",
+      "session": "same session",
+      "balanced_accuracy": 0.5,
+      "accuracy_min": 0.5,
+      "accuracy_max": 0.5,
+      "mae_days": 5.31,
+      "runs": 1
+    },
+    {
+      "input": "full",
+      "stains": "new",
+      "session": "new session",
+      "balanced_accuracy": 0.491,
+      "accuracy_min": 0.449,
+      "accuracy_max": 0.568,
+      "mae_days": 5.23,
+      "runs": 5
+    },
+    {
+      "input": "full",
+      "stains": "new",
+      "session": "same session",
+      "balanced_accuracy": 0.566,
+      "accuracy_min": 0.524,
+      "accuracy_max": 0.614,
+      "mae_days": 4.3,
+      "runs": 5
+    },
+    {
+      "input": "full",
+      "stains": "seen",
+      "session": "new session",
+      "balanced_accuracy": 0.536,
+      "accuracy_min": 0.536,
+      "accuracy_max": 0.536,
+      "mae_days": 4.77,
+      "runs": 1
+    },
+    {
+      "input": "full",
+      "stains": "seen",
+      "session": "same session",
+      "balanced_accuracy": 0.612,
+      "accuracy_min": 0.612,
+      "accuracy_max": 0.612,
+      "mae_days": 3.92,
+      "runs": 1
+    },
+    {
+      "input": "stain",
+      "stains": "new",
+      "session": "new session",
+      "balanced_accuracy": 0.424,
+      "accuracy_min": 0.349,
+      "accuracy_max": 0.48,
+      "mae_days": 5.79,
+      "runs": 5
+    },
+    {
+      "input": "stain",
+      "stains": "new",
+      "session": "same session",
+      "balanced_accuracy": 0.536,
+      "accuracy_min": 0.498,
+      "accuracy_max": 0.573,
+      "mae_days": 4.71,
+      "runs": 5
+    },
+    {
+      "input": "stain",
+      "stains": "seen",
+      "session": "new session",
+      "balanced_accuracy": 0.496,
+      "accuracy_min": 0.496,
+      "accuracy_max": 0.496,
+      "mae_days": 5.04,
+      "runs": 1
+    },
+    {
+      "input": "stain",
+      "stains": "seen",
+      "session": "same session",
+      "balanced_accuracy": 0.546,
+      "accuracy_min": 0.546,
+      "accuracy_max": 0.546,
+      "mae_days": 4.82,
+      "runs": 1
+    }
+  ]
+}

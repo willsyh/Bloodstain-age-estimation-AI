@@ -1,0 +1,28 @@
+{
+  "instrument": {
+    "all": {
+      "regions": 196,
+      "median_abs_err_h": 3.0,
+      "coverage": 0.0
+    },
+    "spearman_all": 0.068,
+    "coverage_image_mean": 0.0,
+    "rejected": "196/196"
+  },
+  "photo": {
+    "all": {
+      "regions": 196,
+      "median_abs_err_h": 187.1,
+      "coverage": 0.291
+    },
+    "accepted": {
+      "regions": 1,
+      "median_abs_err_h": 401.8,
+      "coverage": 0.0
+    },
+    "spearman_all": -0.689,
+    "coverage_image_mean": 0.868,
+    "rejected": "195/196"
+  },
+  "frame_scene_spearman_a_vs_age": -1.0
+}
